@@ -16,13 +16,13 @@ Custom route to login a random user:
 
 ### `Game`
 
-- [`/`](###homepage): homepage 
-- [`game/new`](###new-game): create a new game
-- [`game/<str:pk>`](###update-game): update or view a game
+- [`/`](#homepage): homepage 
+- [`game/new`](#new-game): create a new game
+- [`game/<str:pk>`](#update-game): update or view a game
 
 ### `Stat`
 
-- [`stat/`](###stats): view your stats
+- [`stat/`](#stats): view your stats
 
 ### Homepage
 
