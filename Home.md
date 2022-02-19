@@ -10,6 +10,7 @@ Wordle is a daily word game where players have six attempts to guess a five lett
 -   [Views](Views)
 -   [Templates](Templates)
 -   [Utilities](Utilities)
+-   [Deploying](Deploying)
 
 ## User Stories
 
