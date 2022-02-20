@@ -109,3 +109,10 @@ if i == 0:
     if (timezone.localtime() - streak).days > 1:
         break
 ```
+4. **Tricky**: Max Streak
+   1. When calculating max streak, after traversing all the wins, you need to check if the runner is greater than the max
+
+```py
+if runner > max_count:
+    max_count = runner
+```
