@@ -87,3 +87,14 @@ td.present {
 6. Use flexbox
 
 7. Make everything uppercase through CSS
+
+8. Use your custom font files 
+
+```css
+@font-face {
+    font-family: GalanoGrotesque;
+    font-style: normal;
+    font-weight: 400;
+    src: url("../font/GalanoGrotesqueRegular.otf") format("opentype");
+}
+```

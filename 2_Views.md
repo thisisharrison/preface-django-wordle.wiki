@@ -1,5 +1,9 @@
 # Views
 
+## Overview
+
+[[/images/flowchart.png|flowchart]]
+
 ## Routes
 
 ### `Account`
@@ -46,17 +50,36 @@ Traffic director
 1. **Messages**: Use message to pass data through session.
    1. Definition: one-time notification message (also known as “flash message”) to the user after processing a form or some other types of user input.
    2. Use it for: congrats, giving the answer
+
 2. **Authenticated**: User should be logged in to make updates
    1. Use the `LoginRequiredMixin` or the `login_required()` decorator:
+
 3. **Advanced**: Create a Mixin that checks Permission
    1. Add a `test_func` to see if the game's player id matches with request users id
    2. Add message and redirect if it's not user's game
 
 ### About New Game and Update Game
 
-The Live Version uses Class Based View and Model Forms, but there are easier implementations: 
+The Live Version uses Class Based View, Model Forms and Custom Widgets, but there are easier implementations: 
 
-1. **Easy**: Use function with form
+All the implementations should consider the cases in showed in `clean` [here](3_Templates#formspy).
+
+1. **Easy**: Without form. HTML must have name. In the `request.POST` get the named values.
+
+```html
+<form method="post" action={% url ... %}>
+    <input name="char-0" value="" >
+    ...
+</form>
+```
+
+```py
+def game(request):
+    char0 = request.POST.get("char-0")
+    ...
+```
+
+2. **Easy**: Use function with form
 
 ```py
 def game(request):
@@ -67,7 +90,7 @@ def game(request):
         attempt = forms.AttemptForm(request.POST)
 ```
 
-2. **Medium**: Use Class Based View with `get` and `post`
+3. **Medium**: Use Class Based View with `get` and `post`
 
 [Example](../blob/game/project/wordle_app/views.py)
 

@@ -26,6 +26,10 @@ Wordle is a daily word game where players have six attempts to guess a five lett
 6.  Use the keyboard buttons for input
 7.  Add dark theme
 8.  Add hard mode
+9.  Convert the application to a BFF (Backend for Frontend)
+    1.  Convert views to return JSON and they will become APIs to obtain the needed data
+    2.  Format the data based on the frontend representation (can be Vanilla JavaScript or React)
+    3.  Send the formatted data to the frontend
 
 ## User Stories
 
@@ -33,6 +37,7 @@ Wordle is a daily word game where players have six attempts to guess a five lett
 
 1. As a user, I can see the Game and make a guess (aka attempt).
 2. As a user, after my first guess I will be prompted to login.
+3. As a logged in user, I get redirected to a new game or today's unfinished game. 
 
 ### Authentication
 

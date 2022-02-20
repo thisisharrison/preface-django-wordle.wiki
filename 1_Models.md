@@ -10,6 +10,8 @@ Have students to discuss the data this game needs.
 
 ## Live Version
 
+This is the implementation of the live version. But there are many possible ways!!!
+
 ### `CustomUser`
 
 CustomUser -|-< Games
@@ -70,4 +72,3 @@ User -|- Stats
 | `current_streak` | PositiveIntegerField |                                                             |
 | `max_streak`     | PositiveIntegerField |                                                             |
 
-## **And many ways! Discuss with student**
