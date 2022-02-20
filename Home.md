@@ -14,7 +14,7 @@ Wordle is a daily word game where players have six attempts to guess a five lett
 -   [CSS](6_CSS)
 -   [Deployment](7_Deployment)
 
-## [Live Version]()
+## [Live Version](https://preface-django-wordle.herokuapp.com)
 
 ## Bonus Features to Add on
 
@@ -23,6 +23,9 @@ Wordle is a daily word game where players have six attempts to guess a five lett
 3.  Add an unlimited version that lets user keeps playing
 4.  Add a game room for users to battle
 5.  Scale to n letter games with n + 1 attempts
+6.  Use the keyboard buttons for input
+7.  Add dark theme
+8.  Add hard mode
 
 ## User Stories
 
