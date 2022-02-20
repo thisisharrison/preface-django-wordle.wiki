@@ -21,13 +21,14 @@ Wordle is a daily word game where players have six attempts to guess a five lett
 
 1.  Add a user game history
 2.  Add a leader board
-3.  Add an unlimited version that lets user keeps playing
-4.  Add a game room for users to battle
-5.  Scale to n letter games with n + 1 attempts
-6.  Use the keyboard buttons for input
-7.  Add dark theme
-8.  Add hard mode
-9.  Convert the application to a BFF (Backend for Frontend)
+3.  Use the keyboard buttons for input
+4.  Add an unlimited version that lets user keeps playing
+5.  Add a game room for users to battle
+6.  Scale to n letter games with n + 1 attempts
+7.  Connect to a third party dictionary API to return definition of a word
+8.  Add dark theme
+9.  Add hard mode
+10. Convert the application to a BFF (Backend for Frontend)
     1.  Convert views to return JSON and they will become APIs to obtain the needed data
     2.  Format the data based on the frontend representation (can be Vanilla JavaScript or React)
     3.  Send the formatted data to the frontend
@@ -42,7 +43,7 @@ Wordle is a daily word game where players have six attempts to guess a five lett
 
 ### Authentication
 
-3. As a user, I can sign up, login to an existing account, or play as a random user. This random user has not played a game yet today.
+1. As a user, I can sign up, login to an existing account, or play as a random user. This random user has not played today's game.
 
 ### Game
 
@@ -53,7 +54,7 @@ As a logged in user,...
 6. If my guess is a valid word but the wrong word, I will see letters coloured in "present", "absent" or "correct" in the Game board and keyboard.
 7. If my guess is the right word, I will see a toast with a congratulation word.
 8. If I ran out of guesses, I will see a toast with the right word.
-9. If I enter an old unfinished game and make an attempt, I will get redirected to a new game or my latest game.
+9. If I enter an old unfinished game (aka expired game) and make an attempt, I will get redirected to a new game or my latest game.
 
 ### Stats
 
