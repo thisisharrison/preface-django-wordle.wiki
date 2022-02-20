@@ -40,3 +40,25 @@ const hr = Math.floor((data % (60 * 60 * 24)) / (60 * 60));
 - Format the numbers, eg. if there are 9 seconds left, it's `09` not `9`.
 - Use DOM manipulation (`createElement`, `appendChild`, `innerText`, `removeChild`)
 - Don't forget to `clearInterval`
+
+## Share button
+
+[_index_script.html](../blob/master/project/templates/wordle_stat/_index_script.html)
+
+```
+Preface Wordle Feb 14, 2022 4 / 6
+
+🟩🟩⬛⬛⬛
+🟩🟩⬛⬛🟨
+🟩🟩🟨🟨⬛
+🟩🟩🟩🟩🟩
+```
+
+- From `attempts_list` convert it into emojis. What user shares is a string separated by newlines `\n`
+- Create a `textarea` to store the text. Remove it after coping
+  - Copying involves: 
+
+```js
+element.select(); // selecting
+document.execCommand("copy"); // coping
+```

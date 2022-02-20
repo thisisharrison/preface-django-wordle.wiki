@@ -118,24 +118,57 @@ games = request.user.games.all().order_by("-created_at")
 ```
 
 2. Calculate the data fields and add to context
+
 3. **Tricky**: Current Streak
    1. If user has no wins, return `0`
    2. If user's most recent game is today's game and user lost, return `0`
+   
+        | Day        | 1 | 2 | 3 | Today |
+        |:-----------|:-:|:--|:-:|:------|
+        | Win        | X | X |   |       |
+        | Lose       |   |   |   | X     |
+        | Unfinished |   |   | X |       |
+
    3. If user's most recent winning game is **not** yesterday's game, return `0`:
 
-```py
-# i: index of most recent win
-# streak: most recent win's date
-if i == 0: 
-    # timezone.localtime(): gets today's local date
-    # timedelta is greater than 1 meaning, user did not win yesterday's game
-    if (timezone.localtime() - streak).days > 1:
-        break
-```
+        | Day        | 1 | 2 | 3 | Today |
+        |:-----------|:-:|:--|:-:|:------|
+        | Win        | X | X |   |       |
+        | Lose       |   |   | X |       |
+        | Unfinished |   |   |   | X     |
+
+        ```py
+        # i: index of most recent win
+        # streak: most recent win's date
+        if i == 0: 
+            # timezone.localtime(): gets today's local date
+            # timedelta is greater than 1 meaning, user did not win yesterday's game
+            if (timezone.localtime() - streak).days > 1:
+                break
+        ```
+    
+    4. If user's most recent winning game is yesterday's or today's game, start counting until a game lost is lost or unfinished:
+
+        | Day        | 1 | 2 | 3 | Today |
+        |:-----------|:-:|:--|:-:|:------|
+        | Win        |   | X | X |       |
+        | Lose       | X |   |   |       |
+        | Unfinished |   |   |   | X     |
+
+        ```py
+        # previous winning day - current winning day must equal to 1
+        if (streaks[i - 1] - streak).days == 1:
+            stat_context["current_streak"] += 1
+        else:
+            break
+        ```
+
+
+
 4. **Tricky**: Max Streak
    1. When calculating max streak, after traversing all the wins, you need to check if the runner is greater than the max
 
-```py
-if runner > max_count:
-    max_count = runner
-```
+        ```py
+        if runner > max_count:
+            max_count = runner
+        ```
