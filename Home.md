@@ -10,7 +10,19 @@ Wordle is a daily word game where players have six attempts to guess a five lett
 -   [Views](2_Views)
 -   [Templates](3_Templates)
 -   [Utilities](4_Utilities)
--   [Deploying](5_Deploying)
+-   [JavaScript](5_JavaScript)
+-   [CSS](6_CSS)
+-   [Deployment](7_Deployment)
+
+## [Live Version]()
+
+## Bonus Features to Add on
+
+1.  Add a user game history
+2.  Add a leader board
+3.  Add an unlimited version that lets user keeps playing
+4.  Add a game room for users to battle
+5.  Scale to n letter games with n + 1 attempts
 
 ## User Stories
 
@@ -53,15 +65,10 @@ As a logged in user,...
 11. I can see the countdown of the Next Wordle
 12. I can share the current game state (Win, Loss, or Unfinished)
 
-### Bonus
+### Extra Considerations
 
 As a user,...
 
 13. Logged in or not, I should not be able to view a game that is **not mine**.
 14. On desktop, I can type on the keyboard to input the form without using my mouse.
 
-## Bonus Features TODO
-
-15. Add an unlimited version that lets user keeps playing
-16. Add a game room for users to battle
-17. Scale to n letter games with n + 1 attempts
