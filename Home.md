@@ -13,6 +13,7 @@ Wordle is a daily word game where players have six attempts to guess a five lett
 -   [JavaScript](5_JavaScript)
 -   [CSS](6_CSS)
 -   [Deployment](7_Deployment)
+-   [Other](8_Other)
 
 ## [Live Version](https://preface-django-wordle.herokuapp.com)
 
