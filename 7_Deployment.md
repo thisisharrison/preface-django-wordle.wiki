@@ -9,6 +9,7 @@
 ### Cons: 
 - Server sleeps when there's inactivity
 - Server is based in United States so it's a bit slow for HK traffic
+- Database 10000 row limit in the free plan
 
 
 ## Steps
