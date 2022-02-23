@@ -24,3 +24,20 @@ class Word(models.Model):
     def valid_word(cls, word):
         return word in cls._word_list
 ```
+
+## Custom Widget 
+
+Need `FORM_RENDERER` and add `django.forms` to `INSTALLED_APPS` to use Custom Widgets. 
+
+[https://stackoverflow.com/questions/45844032/django-templatedoesnotexist-in-case-of-a-custom-widget](https://stackoverflow.com/questions/45844032/django-templatedoesnotexist-in-case-of-a-custom-widget)
+
+```py 
+# settings.py
+INSTALLED_APPS = [
+    ...
+    "django.forms",
+    ...
+]
+
+FORM_RENDERER = "django.forms.renderers.TemplatesSetting"
+```
